@@ -1,15 +1,14 @@
 import { strictEqual, deepStrictEqual } from 'node:assert'
-import { fileURLToPath } from 'node:url'
 import tehanu from 'tehanu'
 import { convert } from '../lib/index.js'
 
-const test = tehanu(fileURLToPath(import.meta.url))
+const test = tehanu(import.meta.filename)
 
 const cases = [
   {
     title: 'converts module with no dependency exporting object',
     input: 'define({})',
-    output: 'export default {};',
+    output: 'export default {};'
   },
   {
     title: 'converts module with no dependency and no export',
@@ -19,7 +18,7 @@ const cases = [
   {
     title: 'converts module with no dependency and one export',
     input: 'define(function () { return 42 })',
-    output: 'export default 42;',
+    output: 'export default 42;'
   },
   {
     title: 'converts module with one dependency exporting object',
@@ -30,13 +29,13 @@ export default {};`
   },
   {
     title: 'converts module with one dependency and no import',
-    input: 'define([\'test\'], function () {})',
-    output: 'import \'test\';',
+    input: "define(['test'], function () {})",
+    output: "import 'test';"
   },
   {
     title: 'converts module with one dependency and no export',
     input: 'define(["test"], function (test) {})',
-    output: 'import test from "test";',
+    output: 'import test from "test";'
   },
   {
     title: 'converts module with one dependency, statement and export',
@@ -99,8 +98,8 @@ test('warns about ignored error handler', () => {
 
 test('extract module name', () => {
   let name
-  ({ name } = convert('define("name", ["test"], function () {})'))
-  strictEqual(name, 'name');
-  ({ name } = convert('define("name", function () {})'))
+  ;({ name } = convert('define("name", ["test"], function () {})'))
+  strictEqual(name, 'name')
+  ;({ name } = convert('define("name", function () {})'))
   strictEqual(name, 'name')
 })

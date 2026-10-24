@@ -1,1 +1,1 @@
-export function convert(source: string): { code: string, warnings: string[] }
+export function convert(source: string): { code: string; warnings: string[] }

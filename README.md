@@ -64,7 +64,7 @@ The function `convert` converts the `source` in AMD to `code` in ESM, optionally
 ```js
 import { convert } from 'requirejs-to-esm'
 
-const input =`define(["test"], function (test) {
+const input = `define(["test"], function (test) {
   "use strict";
   console.log('imported:', test);
   return 42; // ultimate answer
