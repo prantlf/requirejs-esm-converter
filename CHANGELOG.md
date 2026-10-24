@@ -1,5 +1,19 @@
 # Changes
 
+## [3.0.0](https://github.com/prantlf/requirejs-esm-converter/compare/v2.2.0...v3.0.0) (2026-10-24)
+
+### Chores
+
+* Upgrade, convert to ESM ([85cf045](https://github.com/prantlf/requirejs-esm-converter/commit/85cf045e3d86f420e4755c1d7c5eddd3065ca82a))
+
+### BREAKING CHANGES
+
+Exports are now divided to ESM and CJS. This remains
+from the previous version and thus it shouldn't break anything.
+Nevertheless, it needs to be tested. The scripts in the bin directory
+are ESM now and need Node.js 22 or newer. This shouldn't be a problem
+today either.
+
 ## [2.2.0](https://github.com/prantlf/requirejs-esm-converter/compare/v2.1.0...v2.2.0) (2026-05-03)
 
 ### Features
