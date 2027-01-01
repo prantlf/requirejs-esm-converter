@@ -1,5 +1,15 @@
 # Changes
 
+## [3.1.0](https://github.com/prantlf/requirejs-esm-converter/compare/v3.0.0...v3.1.0) (2027-01-01)
+
+### Features
+
+* Upgrade dependencies ([fb3bd2d](https://github.com/prantlf/requirejs-esm-converter/commit/fb3bd2d7762519843a087546838bb680062e4d8d))
+
+### Bug Fixes
+
+* Add missing bin script ([6b13786](https://github.com/prantlf/requirejs-esm-converter/commit/6b137868956ea71702755878279ccf407c7e09b9))
+
 ## [3.0.0](https://github.com/prantlf/requirejs-esm-converter/compare/v2.2.0...v3.0.0) (2026-10-24)
 
 ### Chores

@@ -1,6 +1,6 @@
 {
   "name": "requirejs-esm-converter",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "description": "Converts source RequireJS modules from AMD to ESM format.",
   "keywords": [
     "amd",
