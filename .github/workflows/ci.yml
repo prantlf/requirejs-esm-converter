@@ -35,7 +35,7 @@ jobs:
         if: ${{ github.ref_name == 'master' }}
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
-      - uses: prantlf/publish-release-action@v1
+      - uses: prantlf/publish-release-action@v2
         with:
           no-npm-auth: true
           no-archives: true
