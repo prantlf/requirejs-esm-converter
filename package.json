@@ -45,16 +45,16 @@
   },
   "dependencies": {
     "fast-glob": "^3.3.3",
-    "meriyah": "^7.4.0",
-    "recast": "^0.24.0"
+    "meriyah": "^7.4.7",
+    "recast": "^0.25.6"
   },
   "devDependencies": {
-    "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-commonjs": "^29.1.2",
+    "@rollup/plugin-node-resolve": "^16.1.0",
     "c8": "^12.0.0",
-    "oxfmt": "^0.74.0",
-    "oxlint": "^1.89.0",
-    "rollup": "^4.65.0",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "rollup": "^5.2.1",
     "tehanu": "^1.0.1",
     "tehanu-repo-coco": "^1.0.1",
     "tehanu-teru": "^1.0.1"
